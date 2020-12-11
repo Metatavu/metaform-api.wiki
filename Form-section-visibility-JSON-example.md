@@ -10,7 +10,7 @@ Initially when customer opens the form following screen is rendered:
 
 This is because first section does not have any visibleIf rules and thus is always visible but because both the brownie and cupcake -sections have visibleIf -rules that do not yet mach, the remain hidden.
 
-When user selects a brownie following screen is rendered:
+When customer selects a brownie following screen is rendered:
 
 ![](https://static.metatavu.io/metaform/wiki/visibleif-example-brownie-selected.png)
 
@@ -18,7 +18,7 @@ This is caused by following code block in brownie -section:
 
     "visibleIf": {
       "field": "whatdidyoueat",
-      "equals": "cupcake",
+      "equals": "brownie",
       "notEquals": null,
       "and": [],
       "or": [{
@@ -30,7 +30,15 @@ This is caused by following code block in brownie -section:
       }]
     }
 
+Which states that if field "whatdidyoueat" value equals "brownie" or field "whatdidyoueat" value equals "both" the field will be visible. 
 
+In the example customer has chosen "brownie" so the field is visible but the cupcake section remains hidden.
+
+When the customer selects both following screen is rendered
+
+![](https://static.metatavu.io/metaform/wiki/visibleif-example-both-selected.png)
+
+This is because both visibleIf -rules match and thus both are rendered.
 
 Complete form JSON:
 
