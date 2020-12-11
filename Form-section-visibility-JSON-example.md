@@ -6,7 +6,7 @@ This example has a radio list select where customer can choose whether they ate 
 
 Initially when customer opens the form following screen is rendered:
 
-![](https://static.metatavu.io/metaform/wiki/visibleif-example-none-selected.png)
+![](https://static.metatavu.io/metaform/wiki/visibleif-example-sone-selected.png)
 
 This is because first section does not have any visibleIf rules and thus is always visible but because both the brownie and cupcake -sections have visibleIf -rules that do not yet mach, the remain hidden.
 
