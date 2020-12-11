@@ -1,4 +1,4 @@
-This an example of form where user's replies affect what sections of form are rendered and what are hidden. 
+This an example of form where user's replies affect which sections of form are visible and what are hidden. 
 
 Form section visibility rules and defined by "visibleIf" property in section JSON.
 
