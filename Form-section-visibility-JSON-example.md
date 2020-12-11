@@ -1,7 +1,38 @@
-This an example of form where user's replies affect what sections of form are rendered and what are hidden. Same mechanism also works with fields.
+This an example of form where user's replies affect what sections of form are rendered and what are hidden. 
+
+Form section visibility rules and defined by "visibleIf" property in section JSON.
+
+This example has a radio list select where customer can choose whether they ate the brownie, cupcake or both. If customer has eaten brownie or both he/she is queried how did the like the brownie and if customer has eaten the cupcake the same thing is queried about the cupcake.
+
+Initially when customer opens the form following screen is rendered:
+
+![](https://static.metatavu.io/metaform/wiki/visibleif-example-none-selected.png)
+
+This is because first section does not have any visibleIf rules and thus is always visible but because both the brownie and cupcake -sections have visibleIf -rules that do not yet mach, the remain hidden.
+
+When user selects a brownie following screen is rendered:
+
+![](https://static.metatavu.io/metaform/wiki/visibleif-example-brownie-selected.png)
+
+This is caused by following code block in brownie -section:
+
+    "visibleIf": {
+      "field": "whatdidyoueat",
+      "equals": "cupcake",
+      "notEquals": null,
+      "and": [],
+      "or": [{
+        "field": "whatdidyoueat",
+        "equals": "both",
+        "notEquals": null,
+        "and": [],
+        "or": []
+      }]
+    }
 
 
 
+Complete form JSON:
 
     {
       "id": "xxx",
