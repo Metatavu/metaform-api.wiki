@@ -1,6 +1,6 @@
 This an example of form where user's replies affect which sections of form are visible and what are hidden. 
 
-Form section visibility rules and defined by "visibleIf" property in section JSON.
+Form section visibility rules and defined by "visibleIf" -property in section JSON.
 
 This example has a radio list select where customer can choose whether they ate the brownie, cupcake or both. If customer has eaten brownie or both he/she is queried how did the like the brownie and if customer has eaten the cupcake the same thing is queried about the cupcake.
 
