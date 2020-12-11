@@ -40,7 +40,7 @@ When the customer selects both following screen is rendered
 
 This is because both visibleIf -rules match and thus both are rendered.
 
-Complete form JSON:
+Here is a complete form JSON:
 
     {
       "id": "xxx",
