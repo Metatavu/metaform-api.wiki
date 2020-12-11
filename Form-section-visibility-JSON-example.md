@@ -1,3 +1,8 @@
+This an example of form where user's replies affect what sections of form are rendered and what are hidden. Same mechanism also works with fields.
+
+
+
+
     {
       "id": "xxx",
       "replyStrategy": null,
